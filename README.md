@@ -1,5 +1,10 @@
 # React + Vite
 
+⚠️ Disclaimer:
+This project is created for learning and portfolio purposes only.
+Forms and authentication flows are for UI demonstration only.
+No real user data is collected, processed, or stored.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
